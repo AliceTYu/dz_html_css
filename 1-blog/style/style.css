@@ -1,0 +1,50 @@
+body{
+    background: linear-gradient(180deg, #374151 0%, #111827 100%);
+    color: #fff;
+    font-weight: 400;
+}
+
+.logoText{
+    font-size: 18px;
+}
+
+.menuNav a {
+    font-size: 16px;
+    text-decoration: none;
+}
+
+.heroTitle{
+    font-size: 24px;
+    line-height: 158%;
+}
+
+.nameText{
+    font-size: 16px;
+    line-height: 175%;
+}
+
+.grayText{
+    font-size: 14px;
+    line-height: 200%;
+    color: #ABAFB5;
+}
+
+.firstText{
+    font-size: 20px;
+    line-height: 160%;
+}
+
+.secondText{
+    font-size: 16px;
+    line-height: 187%;
+}
+
+.linkSecondText{
+    color: #fff;
+}
+
+.footerText{
+    font-size: 16px;
+    line-height: 175%;
+    color: #A0A3A9;
+}
