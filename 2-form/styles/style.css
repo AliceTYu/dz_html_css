@@ -1,16 +1,47 @@
-body{
-    background-color: #f39494;
-    font-family: "Open Sans", sans-serif;
+*{
+    box-sizing: border-box;
 }
 
-section{
+body{
+    background-color: #f39494;
+    background-image: 
+    linear-gradient(225deg, #ffa5a5 33.09%, rgba(255, 255, 255, 0) 82.34%),
+    linear-gradient(225deg, #fdc5c5 25.45%, rgba(242, 152, 222, 0) 100%);
+    font-family: "Open Sans", sans-serif;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.sectionMain{
     background: #fffefe;
+    box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+    border-radius: 10px;
+    padding: 70px 90px;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.header{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px
 }
 
 h1{
     font-weight: 700;
     font-size: 36px;
     color: #333;
+    margin: 0;
+}
+
+.headerAc{
+    display: flex;
+    gap: 6px;
 }
 
 a {
@@ -20,30 +51,78 @@ a {
 }
 
 p{
+    margin: 0;
     font-weight: 400;
     font-size: 18px;
     color: #666;
 }
 
+.form{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
 input{
     background: #f5f5f5;
+    border-radius: 5px;
     color: #333;
     font-style: italic;
     font-weight: 400;
     font-size: 16px;
+    border: 1px solid #f5f5f5;
+    padding: 9px 11px;
+    width: 100%;
 }
 
 input::placeholder{
     color: #999;
 }
 
+input:active{
+    border: 1px solid #f5f5f5;
+}
+
+input:not(:placeholder-shown){
+    background: #fff;
+}
+
+.formTwo{
+    display: flex;
+    flex-direction: row;
+}
+
+.formTwo input:nth-child(1){
+     border-radius: 5px 0 0 5px;
+}
+.formTwo input:nth-child(2){
+    border-left: 1px solid #fff;
+    border-radius: 0 5px 5px 0;
+}
+
 button{
     background: #089fe0;
     color: #fff;
+    font-size: 18px;
+    width: 100%;
+    border: 0;
+    padding: 9px 11px;
+    border-radius: 5px;
 }
 
 label{
     font-weight: 400;
     font-size: 14px;
     color: #666;
+}
+
+.formCheck{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 2px;
+}
+
+.formCheck input {
+    width: inherit;
 }
