@@ -1,0 +1,98 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    background: linear-gradient(180deg, #374151 0%, #111827 100%);
+    color: #fff;
+    font-weight: 400; 
+}
+
+header {
+    padding: 80px 0;
+}
+
+footer,
+header,
+main {
+    max-width: 896px;
+    margin: 0 auto;
+}
+
+footer {
+    padding: 70px 0;
+}
+
+#search{
+    background-color: rgba(31, 41, 55, 0.6);
+    border-radius: 100px;
+    border: none;
+    height: 40px;
+    padding: 10px 18px;
+}
+
+.logoText{
+    font-size: 18px;
+}
+
+.menuNav a {
+    font-size: 16px;
+    text-decoration: none;
+    color: #fff;
+}
+
+.menuNav ul {
+    list-style: none;
+}
+
+.heroTitle{
+    font-size: 24px;
+    line-height: 158%;
+    padding-bottom: 30px;
+}
+
+.infoBlock{
+    padding-bottom: 28px;
+}
+
+.imgMain{
+    padding-bottom: 70px;
+    border-radius: 5px;
+}
+
+.nameText{
+    font-size: 16px;
+    line-height: 175%;
+}
+
+.grayText{
+    font-size: 14px;
+    line-height: 200%;
+    color: #ABAFB5;
+    padding-bottom: 14px;
+}
+
+.firstText{
+    font-size: 20px;
+    line-height: 160%;
+    padding-bottom: 25px;
+}
+
+.secondText{
+    font-size: 16px;
+    line-height: 187%;
+}
+
+.secondText:not(:last-child){
+    padding-bottom: 20px;
+}
+
+.linkSecondText{
+    color: #fff;
+}
+
+.footerText{
+    font-size: 16px;
+    line-height: 175%;
+    color: #A0A3A9;
+}

@@ -4,36 +4,39 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Form</title>
+    <link rel="stylesheet" href="./styles/style.css">
 </head>
 <body>
-    <header>
-        <h1>Регистрация</h1>
-        <div>
-            <p>Уже есть аккаунт?</p>
-            <a href="#">Войти</a>
-        </div>
-    </header>
-    <main>
-        <form action="#">
+    <section>
+        <header>
+            <h1>Регистрация</h1>
             <div>
-                <input type="text" name="text" id="text" placeholder="Мой компания" value="Мой компания">
+                <p>Уже есть аккаунт?</p>
+                <a href="#">Войти</a>
             </div>
-            <div>
-                <input type="text" name="name" id="name" placeholder="Имя">
-                <input type="text" name="lastname" id="lastname" placeholder="Фамилия">
-            </div>
-            <div>
-                <input type="email" name="email" id="email" placeholder="E-mail">
-            </div>
-            <div>
-                <button type="submit">Зарегистрироваться</button>
-            </div>
-            <div>
-                <input type="checkbox" name="check" id="check">
-                <label for="check">Я прочитал и принимаю</label>
-                <a href="#">Условия использования</a>
-            </div>
-        </form>
-    </main>
+        </header>
+        <main>
+            <form action="#">
+                <div>
+                    <input type="text" name="text" id="text" placeholder="Мой компания" value="Мой компания">
+                </div>
+                <div>
+                    <input type="text" name="name" id="name" placeholder="Имя">
+                    <input type="text" name="lastname" id="lastname" placeholder="Фамилия">
+                </div>
+                <div>
+                    <input type="email" name="email" id="email" placeholder="E-mail">
+                </div>
+                <div>
+                    <button type="submit">Зарегистрироваться</button>
+                </div>
+                <div>
+                    <input type="checkbox" name="check" id="check">
+                    <label for="check">Я прочитал и принимаю</label>
+                    <a href="#">Условия использования</a>
+                </div>
+            </form>
+        </main>
+    </section>
 </body>
 </html>
